@@ -1,0 +1,19 @@
+$primary: rgb(28, 28, 32);
+$primary-rgb: rgb(0, 0, 0);
+$secondary: rgb(73, 73, 73);
+$secondary-rgb: rgb(73, 73, 73);
+$tertiary: rgb(190, 190, 192);
+$light: #f2f0f7;
+$accent: rgb(201, 163, 94);
+
+// craftStore nodes
+$craft-surface: #fcfbfe;
+$craft-border: #d9d5e2;
+$craft-shadow: 0 2px 5px rgba($primary, 0.08);
+
+$press-duration: 120ms;
+$press-easing: ease-out;
+
+$craft-connector: #81768f;
+
+@use 'sass:color';

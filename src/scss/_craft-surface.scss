@@ -1,0 +1,34 @@
+@use './variables' as theme;
+
+.craft-node.card {
+    background-color: var(--app-surface);
+    border: 1px solid var(--app-border);
+    box-shadow: theme.$craft-shadow;
+}
+
+.craft-node.card.is-active {
+    border-color: theme.$accent;
+}
+
+// dependency toggle animation
+
+.dependency-toggle-icon {
+    transition: transform theme.$press-duration theme.$press-easing;
+}
+
+.dependency-toggle:active .dependency-toggle-icon {
+    transform: scale(0.92);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dependency-toggle-icon {
+        transition: none;
+    }
+
+    .dependency-toggle:active .dependency-toggle-icon {
+        transform: none;
+    }
+}
+
+// task side bar
+

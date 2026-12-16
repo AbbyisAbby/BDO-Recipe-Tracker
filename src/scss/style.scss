@@ -1,0 +1,167 @@
+@use 'sass:map';
+@use './variables';
+
+@import 'bootstrap/scss/functions';
+
+$primary: variables.$primary;
+$secondary: variables.$secondary;
+$light: variables.$light;
+
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/variables-dark';
+
+$theme-colors: map.merge(
+    $theme-colors,
+    (
+        'tertiary': variables.$tertiary,
+        'accent': variables.$accent,
+    )
+);
+
+@import 'bootstrap/scss/bootstrap';
+
+// ----------------------------------------
+// custom styles
+
+.grade-white {
+    background: #fff;
+    color: #212529;
+    border: 1px solid #adb5bd;
+}
+.grade-green {
+    background: #146c43;
+    color: #fff;
+}
+.grade-blue {
+    background: #0a58ca;
+    color: #fff;
+}
+.grade-yellow {
+    background: #ffc107;
+    color: #212529;
+}
+.grade-orange {
+    background: #fd7e14;
+    color: #212529;
+}
+.grade-red {
+    background: #b02a37;
+    color: #fff;
+}
+.grade-purple {
+    background: #6f42c1;
+    color: #fff;
+}
+
+:root {
+    --app-page: #f2f0f7;
+    --app-surface: #fcfbfe;
+    --app-border: #d9d5e2;
+    --app-connector: #81768f;
+    --app-accent: #c9a35e;
+}
+
+[data-bs-theme='dark'] {
+    --bs-body-bg: #1d1c23;
+    --bs-body-color: #eeebf3;
+    --bs-tertiary-bg: #302e39;
+    --bs-border-color: #494554;
+
+    --app-page: #16151b;
+    --app-surface: #24222c;
+    --app-border: #494554;
+    --app-connector: #a89bbd;
+    --app-accent: #e1bb75;
+
+    .btn-primary {
+        --bs-btn-color: var(--app-page);
+        --bs-btn-bg: var(--app-accent);
+        --bs-btn-border-color: var(--app-accent);
+        --bs-btn-hover-color: var(--app-page);
+        --bs-btn-hover-bg: #efcc8e;
+        --bs-btn-hover-border-color: #efcc8e;
+        --bs-btn-active-color: var(--app-page);
+        --bs-btn-active-bg: #d4ac65;
+        --bs-btn-active-border-color: #d4ac65;
+        --bs-btn-focus-shadow-rgb: 225, 187, 117;
+        --bs-btn-disabled-color: var(--app-page);
+        --bs-btn-disabled-bg: var(--app-accent);
+        --bs-btn-disabled-border-color: var(--app-accent);
+    }
+
+
+    .btn-outline-primary {
+        --bs-btn-color: var(--app-accent);
+        --bs-btn-border-color: var(--app-accent);
+        --bs-btn-hover-color: var(--app-page);
+        --bs-btn-hover-bg: var(--app-accent);
+        --bs-btn-hover-border-color: var(--app-accent);
+        --bs-btn-active-color: var(--app-page);
+        --bs-btn-active-bg: var(--app-accent);
+        --bs-btn-active-border-color: var(--app-accent);
+        --bs-btn-focus-shadow-rgb: 225, 187, 117;
+    }
+}
+
+[data-bs-theme='light'] .vue-flow {
+    color-scheme: light;
+}
+
+[data-bs-theme='dark'] .vue-flow {
+    color-scheme: dark;
+}
+
+body {
+    background-color: var(--app-page);
+    height: 100vh;
+}
+
+.accordion-button:not(.collapsed):after {
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>") !important;
+}
+
+/* accordion: OPEN */
+.accordion-button:not(.collapsed) {
+    background-color: variables.$secondary; /* Custom background color */
+    color: #ffffff; /* Custom text color */
+}
+.accordion-button.collapsed:hover {
+    background-color: variables.$tertiary; /* Custom background color */
+}
+
+.accordion-body {
+    background-color: #ffffff;
+    border: variables.$tertiary 1px solid;
+}
+
+.accordion-button:focus {
+    border-color: rgba(0, 0, 0, 0.125);
+}
+
+// Hide number input arrows
+/* Chrome, Safari, Edge */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+// bootstrap icon
+// @import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css');
+
+.app-icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask-position: center;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+}
