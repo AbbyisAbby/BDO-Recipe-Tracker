@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="">
+    <head>
+        <!-- colorscheme script -->
+        <script>
+            const savedTheme = localStorage.getItem('bdo-theme')
+            const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+
+            document.documentElement.dataset.bsTheme =
+                savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : systemTheme
+        </script>
+        <meta charset="UTF-8" />
+        <!-- TODO: change favicon -->
+        <link rel="icon" href="/JS2-Final-2026/favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- 
+        Name:
+        Simple Inventory
+        Crafts Tracker
+        BDO Recipe Tracker
+        -->
+        <title>BDO Recipe Tracker</title>
+      <script type="module" crossorigin src="/JS2-Final-2026/assets/index-CmzMkLlL.js"></script>
+      <link rel="stylesheet" crossorigin href="/JS2-Final-2026/assets/index-ElVidzLc.css">
+    </head>
+    <body>
+        <div id="app"></div>
+
+        <!-- scripts -->
+    </body>
+</html>

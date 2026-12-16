@@ -1,0 +1,1 @@
+import{rt as e}from"./index-CmzMkLlL.js";function t(t,n,r){e([t,n],([e,t],i,a)=>{if(!e||!t)return;let o=new IntersectionObserver(([e])=>{e.isIntersecting&&n()&&r()},{root:e.parentElement});o.observe(e),a(()=>o.disconnect())},{flush:`post`})}export{t};
