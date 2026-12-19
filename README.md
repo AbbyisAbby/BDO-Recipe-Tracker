@@ -2,7 +2,7 @@
 
 A web application for organizing crafting recipes, tracking owned materials, and planning multi-step crafting projects in **Black Desert Online (BDO)**.
 
-**[Live Demo](https://abbyisabby.github.io/JS2-Final-2026/)** · **[Source Code](https://github.com/AbbyisAbby/JS2-Final-2026)**
+**[Live Demo](https://abbyisabby.github.io/BDO-Recipe-Tracker/)** · **[Source Code](https://github.com/AbbyisAbby/BDO-Recipe-Tracker)**
 
 ## Key Features
 
@@ -31,8 +31,8 @@ A web application for organizing crafting recipes, tracking owned materials, and
 1. Download source code zip from github repo or clone the repository in your terminal.
 
    ```bash
-   git clone https://github.com/AbbyisAbby/JS2-Final-2026.git
-   cd JS2-Final-2026
+   git clone https://github.com/AbbyisAbby/BDO-Recipe-Tracker.git
+   cd BDO-Recipe-Tracker
    ```
 
 2. Install dependencies.

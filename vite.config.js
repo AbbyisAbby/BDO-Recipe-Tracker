@@ -5,7 +5,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-    base: '/JS2-Final-2026/',
+    base: '/BDO-Recipe-Tracker/',
     plugins: [vue(), vueDevTools()],
     resolve: {
         alias: {
