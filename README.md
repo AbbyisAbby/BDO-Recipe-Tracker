@@ -79,9 +79,6 @@ Ensure that corresponding Supabase Row Level Security (RLS) policies and databas
 - [BDO Data Extractor](https://github.com/iDevelopThings/bdo-data-extractor)
   — Game data extraction and crafting recipe definitions.
 
-- [BDOLytics](https://bdolytics.com/en/cooking)
-  — Crafting yield data and material substitution groups verification.
-
 - [BDO Codex](https://bdocodex.com/us/)
   — Additional recipe and ingredient verification.
 
