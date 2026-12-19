@@ -5,7 +5,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-    base: './',
+    base: '/JS2-Final-2026/',
     plugins: [vue(), vueDevTools()],
     resolve: {
         alias: {
