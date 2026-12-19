@@ -28,7 +28,7 @@ A web application for organizing crafting recipes, tracking owned materials, and
 
 ### Installation
 
-1. Clone the repository.
+1. Download source code zip from github repo or clone the repository in your terminal.
 
    ```bash
    git clone https://github.com/AbbyisAbby/JS2-Final-2026.git
