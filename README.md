@@ -55,6 +55,22 @@ A web application for organizing crafting recipes, tracking owned materials, and
    npm run dev
    ```
 
+### Custom Catalog & Permissions (Optional)
+The application can be adapted to other games or crafting systems by populating your own database with custom items and recipes. The current implementation uses Supabase, but other database providers can be supported by adapting the data access and authentication layers.
+
+Catalog management permissions are controlled through Supabase Auth using custom flags stored in the user's `app_metadata`.
+
+By default, newly registered users have read-only access to the shared item catalog and can manage their personal inventory and crafting tasks.
+
+| Permission Flag | Access Level |
+| --- | --- |
+| `catalog_admin` | Create and manage all catalog items and tags. |
+| `catalog_editor` | Create catalog items and manage their own entries. |
+| Neither | Read-only access to the shared catalog. |
+
+Permission checks in the frontend are defined in `src/App.vue`.
+Ensure that corresponding Supabase Row Level Security (RLS) policies and database functions enforce the same access rules.
+
 ## Data Sources and Acknowledgements
 
 - [Arsha API](https://github.com/guy0090/api.arsha.io)
